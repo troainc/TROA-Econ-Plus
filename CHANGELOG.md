@@ -1,3 +1,15 @@
+# Econ+ Changelog
+
+## 2026-11-30 - Public changelog reconciliation
+
+- Reconcile the documented v1.8.0-alpha LCD overhaul, preceding banking/market history, configuration-example synchronization and October setup/player/Bifrost operator guides.
+
+- Keep Econ+ as the owner of its accounts and transaction records, with the optional Keen mirror and plugin integrations retaining their documented scope. Financial recovery and live-server acceptance gates remain open; no new economy release or transaction is implied.
+
+Public history cutoff: [`a07c9832a3ba`](https://github.com/troainc/TROA-Econ-Plus/commit/a07c9832a3bae4b7ab2d20d3167fe0216371e5aa). See the [complete public commit index](CHANGELOG-COMMITS.md) for dates, subjects and links.
+
+Documentation-only reconciliation. Existing version numbers, release assets and installation state are unchanged.
+
 ## 2026-10-09 — Bifrost Plugin Panel operator guide
 
 - Adds connection steps in the README and a detailed operator guide for opening this plugin’s workspace, permissions, settings, commands, and troubleshooting.
@@ -366,4 +378,3 @@ surfaced through chat commands, LCD panels, and the server-side plugin API.
 ## Documentation navigation - 2026-10-03
 
 - Added a direct README link to the Econ+ documentation index and setup handbook.
-
